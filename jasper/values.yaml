@@ -35,6 +35,51 @@ config:
       usernameClaim: ''
       tokenEndpoint: ''
       scimEndpoint: ''
+      # Plain (not base64) JWT secret, stored in the jasper-jwt-config Secret
+      secret: ''
+      # Optional overrides below are only set when not null or empty
+      verifiedEmailClaim: ''
+      defaultUser: ''
+      # e.g. 1s
+      maxRequestsPeriod: ''
+      maxConcurrentRequests: ''
+      maxConcurrentScripts: ''
+    # Server overrides for all origins. Optional, only set when not null or empty.
+    # Lists may be YAML lists or comma separated strings. An empty list ([]) clears the setting.
+    server:
+      emailHost: ''
+      maxSources: ''
+      fuzzySearch: ~
+      modSeals: ~
+      editorSeals: ~
+      cursorSeals: ~
+      audit: ~
+      webOrigins: ~
+      maxReplEntityBatch: ''
+      sshOrigins: ~
+      keyType: ''
+      keySize: ''
+      maxPushEntityBatch: ''
+      maxPullEntityBatch: ''
+      scriptSelectors: ~
+      scriptWhitelist: ~
+      hostWhitelist: ~
+      hostBlacklist: ~
+      # e.g. 1s
+      maxRequestsPeriod: ''
+      maxConcurrentScripts: ''
+      maxConcurrentReplication: ''
+      maxConcurrentFetch: ''
+      # local, gcs or s3
+      storage: ''
+      storageBucket: ''
+      storageRoutes: ~
+      # storageRoutes:
+      #   - storage: s3
+      #     bucket: my-bucket
+      #     namespaces: [cache]
+      #     tenants: [default]
+      #     cdnBaseUrl: https://cdn.example.com
   mail:
     host: smtp-relay.gmail.com
     port: 587
