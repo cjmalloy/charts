@@ -3,6 +3,20 @@ entries:
   jasper:
   - apiVersion: v2
     appVersion: v1.5
+    created: "2026-12-18T03:39:30.204793718Z"
+    dependencies:
+    - name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: 18.12.17
+    description: A Helm chart for Kubernetes
+    digest: ab9bbcc5ae54f5bc0cc8355899a4c9753aca570d1b7212b6e0de58d61a059b90
+    name: jasper
+    type: application
+    urls:
+    - https://github.com/cjmalloy/charts/releases/download/jasper-1.0.217/jasper-1.0.217.tgz
+    version: 1.0.217
+  - apiVersion: v2
+    appVersion: v1.5
     created: "2026-12-10T23:49:53.133640329Z"
     dependencies:
     - name: postgresql
@@ -3257,4 +3271,4 @@ entries:
     urls:
     - https://github.com/cjmalloy/charts/releases/download/jasper-ui-1.0.1/jasper-ui-1.0.1.tgz
     version: 1.0.1
-generated: "2026-12-10T23:49:53.134763584Z"
+generated: "2026-12-18T03:39:30.205101182Z"
