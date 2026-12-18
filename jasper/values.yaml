@@ -260,7 +260,7 @@ sshTunnel:
     image:
       repository: ghcr.io/cjmalloy/jasper-ssh-controller
       pullPolicy: IfNotPresent
-      tag: v1.3.1
+      tag: v1.3.2
 
     rolloutDelay: 0s
 
